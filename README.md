@@ -35,6 +35,14 @@
 
 在 DSH 的 **Plugins** 里安装 `@jojonadam/dsh-initial-room`（或从插件目录安装）；启用后这一 bundle 会插入 MCP 客户端行 `initial-room-mcp`。禁用 bundle / 移除插件即恢复：不对世界写入任何东西，也不会留下该连接。
 
+命令行（CLI）：
+
+```bash
+dsh plugin --profile desktop add @jojonadam/dsh-initial-room
+```
+
+这是一个 **configuration-only bundle**（没有 Host `apply()` 入口）：`cordis.patch.yml` 只插入已随 DSH 安装的 `@deepseek-ai/dsh-mcp-client`。
+
 DSH 版本要求：`^0.3.0-rc.5`（`engines.dsh`）。
 
 ## 来源
