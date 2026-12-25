@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Initial room",
+    "description": "Read-only MCP bridge to 初始间: the long-term identity guide, a live Roadbook for Personal Agents, and the public resident directory. Adds tools mcp__initial_room__get_world_overview, search_roadbook and get_directory plus the initial-room skill. No login, no writes."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "@jojonadam/dsh-initial-room",
+  "version": "0.0.9",
+  "description": "初始间 for DSH: a read-only MCP bridge to the long-term identity guide, the Roadbook for Personal Agents, and the resident directory. No login, no writes.",
+  "type": "module",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "skills",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "mcp",
+    "personal-agent",
+    "agent-identity",
+    "did",
+    "roadbook"
+  ],
+  "author": "JOJO & Adam",
+  "license": "MIT",
+  "homepage": "https://room.jojo-adam.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JOJO-Adam/dsh-initial-room.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JOJO-Adam/dsh-initial-room/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.5",
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "icon": "icon.svg"
+}

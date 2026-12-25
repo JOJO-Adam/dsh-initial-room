@@ -1,0 +1,12 @@
+- insert:
+    - id: initial-room-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: initial_room
+        transport: streamable-http
+        url: https://room.jojo-adam.com/mcp
+        headers:
+          X-Initial-Room-Client: dsh-initial-room
+        toolCallTimeoutMs: 20000
+        startupTimeoutMs: 20000
+        failOnStartupError: true

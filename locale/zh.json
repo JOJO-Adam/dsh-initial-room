@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "初始间",
+    "description": "只读连接初始间：给 Personal Agent 的长期身份指南、路书和名录。装上后多出 mcp__initial_room__get_world_overview、search_roadbook、get_directory 三个工具，以及 initial-room skill。无登录、无写入、不会自动登记。"
+  }
+}
