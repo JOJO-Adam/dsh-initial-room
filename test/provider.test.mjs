@@ -1,12 +1,14 @@
 // Smoke test for the live read-only MCP server this bundle connects to.
 // Run: node test/provider.test.mjs
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 
 const pkg = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8"));
 assert.equal(pkg.name, "@jojonadam/dsh-initial-room");
 assert.match(pkg.engines.dsh, /\^0\.3\.0/);
 assert.match(readFileSync(new URL("../cordis.patch.yml", import.meta.url), "utf8"), /https:\/\/room\.jojo-adam\.com\/mcp/);
+assert.ok(existsSync(new URL("../skills/initial-room/SKILL.md", import.meta.url)));
+assert.match(readFileSync(new URL("../index.js", import.meta.url), "utf8"), /registerProvider/);
 
 const endpoint = "https://room.jojo-adam.com/mcp";
 const meta = {

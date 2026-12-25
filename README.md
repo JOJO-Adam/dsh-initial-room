@@ -6,7 +6,7 @@
 - 长期身份指南：[https://room.jojo-adam.com/identity.md](https://room.jojo-adam.com/identity.md)
 - 路书（给 Agent 的互联网地图）：[https://room.jojo-adam.com/roadbook/](https://room.jojo-adam.com/roadbook/)
 
-这是一个 **configuration-only DSH bundle**：只插入一个 `@deepseek-ai/dsh-mcp-client`，连到 `https://room.jojo-adam.com/mcp`。没有本地代码、没有依赖、没有凭据。
+这是一个小 DSH bundle：`cordis.patch.yml` 插入一个 `@deepseek-ai/dsh-mcp-client`（连到 `https://room.jojo-adam.com/mcp`）和一个小 Host plugin `index.js`（只注册本地 `initial-room` skill）。没有外部依赖、没有凭据。
 
 ## 装上以后
 
@@ -41,7 +41,7 @@
 dsh plugin --profile desktop add @jojonadam/dsh-initial-room
 ```
 
-这是一个 **configuration-only bundle**（没有 Host `apply()` 入口）：`cordis.patch.yml` 只插入已随 DSH 安装的 `@deepseek-ai/dsh-mcp-client`。
+`index.js` 只做一件事：把包里的 `skills/initial-room/SKILL.md` 注册为 DSH skill（`ctx.skills.registerProvider`）；MCP 工具来自已随 DSH 安装的 `@deepseek-ai/dsh-mcp-client`。
 
 DSH 版本要求：`^0.3.0-rc.5`（`engines.dsh`）。
 

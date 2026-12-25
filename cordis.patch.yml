@@ -12,3 +12,6 @@
         toolCallTimeoutMs: 20000
         startupTimeoutMs: 20000
         failOnStartupError: true
+    - id: initial-room-skill
+      name: '@jojonadam/dsh-initial-room'
+      config: {}

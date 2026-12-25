@@ -1,13 +1,15 @@
 {
   "name": "@jojonadam/dsh-initial-room",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "初始间 for DSH: a read-only MCP bridge to the long-term identity guide, the Roadbook for Personal Agents, and the resident directory. No login, no writes.",
   "type": "module",
   "exports": {
+    ".": "./index.js",
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg"
   },
   "files": [
+    "index.js",
     "cordis.patch.yml",
     "locale/*.json",
     "skills",
@@ -46,5 +48,6 @@
       "patch": "./cordis.patch.yml"
     }
   },
+  "main": "index.js",
   "icon": "icon.svg"
 }
