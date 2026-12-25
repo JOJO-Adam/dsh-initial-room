@@ -1,3 +1,5 @@
+# Bundle: @jojonadam/dsh-initial-room
+# Inserts only the existing MCP client; no local code or credentials.
 - insert:
     - id: initial-room-mcp
       name: '@deepseek-ai/dsh-mcp-client'
